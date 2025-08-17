@@ -1,0 +1,137 @@
+body,
+h1,
+h2,
+h3,
+p,
+img {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+}
+
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+hr {
+    border: 1px solid #111;
+}
+
+.contact {
+    text-align: center;
+    padding: 20px;
+}
+
+.contact h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.contact p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#form {
+    text-align: center;
+    padding: 20px;
+}
+
+#form h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.submit {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: white;
+    color: black;
+}
+
+.social {
+    text-align: center;
+    padding: 20px;
+}
+
+.social h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.social a {
+    display: block;
+    margin: 10px 0;
+    text-decoration: none;
+    color: #111;
+}
+
+.social img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.footer {
+    text-align: center;
+    background-color: #111;
+    color: white;
+    padding: 20px;
+}
+
+@media screen and (max-width: 480px) {
+    header {
+        padding: 20px;
+    }
+
+    .contact,
+    #form,
+    .social {
+        padding: 10px;
+    }
+
+    .social {
+        margin-bottom: 10px;
+    }
+}
+
+body {
+    background-image: url('./img/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', sans-serif;
+}
